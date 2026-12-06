@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "design-assist": {
+      "type": "http",
+      "url": "https://designassist.sevengables.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "seven-gables-ai",
+  "description": "Seven Gables Real Estate's AI tools for its agents.",
+  "owner": { "name": "Seven Gables Real Estate" },
+  "plugins": [
+    {
+      "name": "design-assist",
+      "source": "./plugins/design-assist",
+      "description": "Gives your Claude the Seven Gables brand rules, print sizes, logos and your own contact block, so the flyers, postcards and social posts you design follow the brand. Sign in with your Seven Gables Google account.",
+      "version": "0.1.0",
+      "category": "design",
+      "keywords": ["real estate", "brand", "print", "Claude Design"]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "design-assist",
+  "displayName": "Design Assist",
+  "version": "0.1.0",
+  "description": "Seven Gables brand rules, print sizes, logos and your own contact block for your Claude. Beta.",
+  "author": { "name": "Seven Gables Real Estate" }
+}
