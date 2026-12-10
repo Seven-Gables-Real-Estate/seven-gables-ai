@@ -8,7 +8,7 @@ Claude plugins from Seven Gables Real Estate for Seven Gables agents.
 
 ## Add this marketplace
 
-In Claude, open **Customize → Plugins**, choose to add a marketplace, and enter:
+In Claude, open **Settings → Plugins**. Click **Add → Add marketplace → Add from a repository**, and enter:
 
 ```
 https://github.com/Seven-Gables-Real-Estate/seven-gables-ai

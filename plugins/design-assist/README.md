@@ -15,7 +15,7 @@ Design Assist only **reads**. It does not order, print, send or change anything.
 
 1. Install the plugin from the `seven-gables-ai` marketplace (see the main README). In Claude Code:
    `/plugin install design-assist@seven-gables-ai`
-2. Open Claude's connector settings, find **design-assist**, and click **Connect**.
+2. In Claude, open **Settings → Plugins**, find **Design Assist**, and click **Connect**.
 3. Sign in with your **Seven Gables Google account** (`@sevengables.com`). Other accounts are refused.
 4. Allow Design Assist on the consent page.
 
@@ -36,9 +36,9 @@ the right size and your contact block.
 
 ## If it stops answering
 
-Open Claude's connector settings and click **Reconnect** on design-assist. Claude does not
+In Claude, open **Settings → Plugins** and click **Reconnect** on Design Assist. Claude does not
 always ask you to do this itself.
 
 ## Remove it
 
-In Claude: **Settings → Connectors**, then disconnect design-assist.
+In Claude: **Settings → Plugins**, then remove Design Assist from its **…** menu.
