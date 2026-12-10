@@ -1,6 +1,6 @@
-# Design Assist (beta)
+# Seven Gables Design Assist (beta)
 
-Design Assist connects your own Claude (Claude Design, Cowork or a chat) to Seven Gables.
+Seven Gables Design Assist connects your own Claude (Claude Design, Cowork or a chat) to Seven Gables.
 With it, Claude can read:
 
 - the Seven Gables brand rules (logo use, colours, fonts, compliance lines);
@@ -13,11 +13,13 @@ Design Assist only **reads**. It does not order, print, send or change anything.
 
 ## Connect
 
-1. Install the plugin from the `seven-gables-ai` marketplace (see the main README). In Claude Code:
-   `/plugin install design-assist@seven-gables-ai`
-2. In Claude, open **Settings → Plugins**, find **Design Assist**, and click **Connect**.
-3. Sign in with your **Seven Gables Google account** (`@sevengables.com`). Other accounts are refused.
-4. Allow Design Assist on the consent page.
+1. In Claude, click **Plugins** in the left sidebar and add the `seven-gables-ai` marketplace (see the main README).
+2. Click **+** on **Seven Gables Design Assist**.
+3. Claude asks you to finish the setup. Click **Add…** beside the connector, keep the default settings, and click **Add**.
+4. Sign in with your **Seven Gables Google account** (`@sevengables.com`). Other accounts are refused.
+5. Allow Design Assist on the permission page.
+
+In Claude Code: `/plugin install design-assist@seven-gables-ai`, then connect it from `/mcp`.
 
 If your Claude account is on a Team or Enterprise plan, an owner of that plan may need to add
 the connector for the organization first.
@@ -36,9 +38,9 @@ the right size and your contact block.
 
 ## If it stops answering
 
-In Claude, open **Settings → Plugins** and click **Reconnect** on Design Assist. Claude does not
+In Claude, click **Plugins** in the left sidebar and click **Reconnect** on Seven Gables Design Assist. Claude does not
 always ask you to do this itself.
 
 ## Remove it
 
-In Claude: **Settings → Plugins**, then remove Design Assist from its **…** menu.
+In Claude: **Plugins** in the left sidebar, then remove Seven Gables Design Assist from its **…** menu.

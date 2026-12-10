@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "design-assist": {
+    "Seven Gables Design Assist": {
       "type": "http",
       "url": "https://designassist.sevengables.com/mcp"
     }

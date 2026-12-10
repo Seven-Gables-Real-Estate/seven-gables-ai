@@ -4,17 +4,17 @@ Claude plugins from Seven Gables Real Estate for Seven Gables agents.
 
 | Plugin | What it does |
 |---|---|
-| [Design Assist](plugins/design-assist) | Gives your Claude the Seven Gables brand rules, print sizes, logos and your own contact block. **Beta.** |
+| [Seven Gables Design Assist](plugins/design-assist) | Gives your Claude the Seven Gables brand rules, print sizes, logos and your own contact block. **Beta.** |
 
 ## Add this marketplace
 
-In Claude, open **Settings → Plugins**. Click **Add → Add marketplace → Add from a repository**, and enter:
+In Claude, click **Plugins** in the left sidebar. Click **Add → Add marketplace**, enter this, and click **Sync**:
 
 ```
-https://github.com/Seven-Gables-Real-Estate/seven-gables-ai
+Seven-Gables-Real-Estate/seven-gables-ai
 ```
 
-Then install the plugin you want. In Claude Code:
+Keep **Sync automatically** on. Then click **+** on the plugin you want. In Claude Code:
 
 ```
 /plugin marketplace add Seven-Gables-Real-Estate/seven-gables-ai
