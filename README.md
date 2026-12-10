@@ -14,7 +14,7 @@ In Claude, click **Plugins** in the left sidebar. Click **Add → Add marketplac
 Seven-Gables-Real-Estate/seven-gables-ai
 ```
 
-Keep **Sync automatically** on. Then click **+** on the plugin you want. In Claude Code:
+Keep **Sync automatically** on. Then click the plugin you want and click **Add** in the top-right corner. In Claude Code:
 
 ```
 /plugin marketplace add Seven-Gables-Real-Estate/seven-gables-ai

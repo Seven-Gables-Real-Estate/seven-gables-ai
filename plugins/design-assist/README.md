@@ -14,7 +14,7 @@ Design Assist only **reads**. It does not order, print, send or change anything.
 ## Connect
 
 1. In Claude, click **Plugins** in the left sidebar and add the `seven-gables-ai` marketplace (see the main README).
-2. Click **+** on **Seven Gables Design Assist**.
+2. Click **Seven Gables Design Assist** to open its page. Click **Add** in the top-right corner.
 3. Claude asks you to finish the setup. Click **Add…** beside the connector, keep the default settings, and click **Add**.
 4. Sign in with your **Seven Gables Google account** (`@sevengables.com`). Other accounts are refused.
 5. Allow Design Assist on the permission page.
