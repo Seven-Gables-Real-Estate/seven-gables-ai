@@ -22,8 +22,9 @@ Design Assist only **reads**. It does not order, print, send or change anything.
 
 In Claude Code: `/plugin install design-assist@seven-gables-ai`, then connect it from `/mcp`.
 
-If your Claude account is on a Team or Enterprise plan, an owner of that plan may need to add
-the connector for the organization first.
+On a Seven Gables Claude Team account the plugin is already there: open **Settings → Plugins**,
+scroll down to **Not active**, and click **Finish setup** next to Seven Gables Design Assist.
+Then do steps 4 and 5.
 
 You can also add it without the plugin: add a custom connector with this URL:
 
